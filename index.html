@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1xBet Bonus - Code Promo GTE69</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background-color: #0b1622; color: #ffffff; text-align: center; margin: 0; padding: 15px; }
+        .container { max-width: 440px; margin: 15px auto; background: #162638; padding: 22px; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.6); border: 1px solid #233b56; }
+        .badge { display: inline-block; background: #ff9900; color: #000; font-weight: bold; font-size: 12px; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 10px; }
+        h1 { color: #14a0ff; font-size: 23px; margin: 5px 0 10px 0; line-height: 1.2; }
+        .bonus { font-size: 21px; font-weight: 800; color: #70c100; margin: 12px 0; }
+        .subtext { font-size: 14px; color: #cbd5e1; margin-bottom: 18px; }
+        .promo-box { background: #0b1622; border: 2px dashed #14a0ff; padding: 16px; border-radius: 10px; margin: 18px 0; }
+        .code { font-size: 28px; font-weight: 900; letter-spacing: 3px; color: #ffffff; display: block; margin-bottom: 12px; }
+        .copy-btn { background: #14a0ff; color: #ffffff; border: none; padding: 11px 22px; border-radius: 6px; font-size: 16px; cursor: pointer; font-weight: bold; width: 100%; max-width: 240px; }
+        .copy-btn:active { background: #0d82d4; }
+        .steps { text-align: left; background: #101e2d; padding: 12px 16px; border-radius: 8px; font-size: 14px; line-height: 1.6; margin: 15px 0; color: #e2e8f0; }
+        .cta-btn { display: block; background: #70c100; color: #ffffff; text-decoration: none; padding: 18px 15px; border-radius: 8px; font-size: 19px; font-weight: 800; margin-top: 18px; box-shadow: 0 4px 12px rgba(112, 193, 0, 0.4); }
+        .warning { font-size: 11px; color: #8899a6; margin-top: 22px; line-height: 1.4; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <span class="badge" id="badge">OFFRE VIP ACTIVE</span>
+    <h1 id="title">BONUS DE BIENVENUE 1XBET</h1>
+    <div class="bonus" id="bonusText">Jusqu'à 130 000 XAF (ou 200$) OFFERTS !</div>
+    <p class="subtext" id="subtitle">Dépôts et retraits rapides (Mobile Money, Cartes, Portefeuilles électroniques)</p>
+
+    <div class="promo-box">
+        <span class="code" id="promoCode">GTE69</span>
+        <button class="copy-btn" id="copyBtn" onclick="copierCode()">📋 COPIER LE CODE</button>
+        <p id="msg" style="color: #70c100; font-size: 13px; font-weight: bold; margin: 8px 0 0 0;"></p>
+    </div>
+
+    <div class="steps" id="steps">
+        1️⃣ Copie le code promo <strong>GTE69</strong><br>
+        2️⃣ Clique sur le bouton vert ci-dessous<br>
+        3️⃣ Colle le code lors de ton inscription pour activer le bonus
+    </div>
+
+    <a href="https://reffpa.com/L?" id="ctaBtn" class="cta-btn">S'INSCRIRE MAINTENANT ➔</a>
+
+    <div class="warning" id="warning">18+ | Les jeux d'argent comportent des risques. Jouez de manière responsable.</div>
+</div>
+
+<script>
+// Détection automatique de la langue du navigateur (Français vs Anglais pour Égypte, Somalie, Bangladesh)
+var userLang = navigator.language || navigator.userLanguage;
+if (!userLang.toLowerCase().startsWith('fr')) {
+    document.getElementById('badge').innerText = "VIP WELCOME OFFER";
+    document.getElementById('title').innerText = "1XBET EXCLUSIVE BONUS";
+    document.getElementById('bonusText').innerText = "Up to 200% First Deposit Bonus!";
+    document.getElementById('subtitle').innerText = "Fast deposits & withdrawals (Mobile Money, Cards, E-wallets)";
+    document.getElementById('copyBtn').innerText = "📋 COPY PROMO CODE";
+    document.getElementById('steps').innerHTML = "1️⃣ Copy promo code <strong>GTE69</strong><br>2️⃣ Tap the green button below<br>3️⃣ Paste the code during registration to claim your bonus";
+    document.getElementById('ctaBtn').innerText = "REGISTER & CLAIM BONUS ➔";
+    document.getElementById('warning').innerText = "18+ | Gambling involves risk. Please play responsibly.";
+}
+
+function copierCode() {
+    var code = document.getElementById("promoCode").innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(code);
+    } else {
+        var temp = document.createElement("input");
+        document.body.appendChild(temp);
+        temp.value = code;
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+    }
+    var isFr = (navigator.language || navigator.userLanguage).toLowerCase().startsWith('fr');
+    document.getElementById("msg").innerText = isFr ? "✅ Code copié ! Clique sur le bouton vert." : "✅ Code copied! Tap the green button below.";
+}
+</script>
+
+</body>
+</html>
