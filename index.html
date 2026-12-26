@@ -3,59 +3,210 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>1xBet Bonus - Code Promo GTE69</title>
+    <title>1xBet VIP | Code Promo Officiel GTE69</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background-color: #0b1622; color: #ffffff; text-align: center; margin: 0; padding: 15px; }
-        .container { max-width: 440px; margin: 15px auto; background: #162638; padding: 22px; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.6); border: 1px solid #233b56; }
-        .badge { display: inline-block; background: #ff9900; color: #000; font-weight: bold; font-size: 12px; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 10px; }
-        h1 { color: #14a0ff; font-size: 23px; margin: 5px 0 10px 0; line-height: 1.2; }
-        .bonus { font-size: 21px; font-weight: 800; color: #70c100; margin: 12px 0; }
-        .subtext { font-size: 14px; color: #cbd5e1; margin-bottom: 18px; }
-        .promo-box { background: #0b1622; border: 2px dashed #14a0ff; padding: 16px; border-radius: 10px; margin: 18px 0; }
-        .code { font-size: 28px; font-weight: 900; letter-spacing: 3px; color: #ffffff; display: block; margin-bottom: 12px; }
-        .copy-btn { background: #14a0ff; color: #ffffff; border: none; padding: 11px 22px; border-radius: 6px; font-size: 16px; cursor: pointer; font-weight: bold; width: 100%; max-width: 240px; }
-        .copy-btn:active { background: #0d82d4; }
-        .steps { text-align: left; background: #101e2d; padding: 12px 16px; border-radius: 8px; font-size: 14px; line-height: 1.6; margin: 15px 0; color: #e2e8f0; }
-        .cta-btn { display: block; background: #70c100; color: #ffffff; text-decoration: none; padding: 18px 15px; border-radius: 8px; font-size: 19px; font-weight: 800; margin-top: 18px; box-shadow: 0 4px 12px rgba(112, 193, 0, 0.4); }
-        .warning { font-size: 11px; color: #8899a6; margin-top: 22px; line-height: 1.4; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: radial-gradient(circle at top, #122b49 0%, #070f18 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+        .card {
+            width: 100%;
+            max-width: 430px;
+            background: #101f33;
+            border: 1px solid #1e3a5f;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+        }
+        .header {
+            background: linear-gradient(90deg, #0d233a 0%, #163b63 100%);
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e3a5f;
+        }
+        .brand { font-size: 22px; font-weight: 900; letter-spacing: 0.5px; color: #ffffff; }
+        .brand span { color: #14a0ff; }
+        .verified {
+            background: rgba(112, 193, 0, 0.15);
+            color: #70c100;
+            border: 1px solid #70c100;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+        .content { padding: 22px 20px; text-align: center; }
+        .timer-bar {
+            background: #09131f;
+            color: #ffb800;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-bottom: 14px;
+            border: 1px solid rgba(255, 184, 0, 0.3);
+        }
+        h1 { font-size: 22px; font-weight: 800; line-height: 1.25; margin-bottom: 8px; }
+        .highlight {
+            font-size: 26px;
+            font-weight: 900;
+            color: #70c100;
+            text-shadow: 0 2px 10px rgba(112, 193, 0, 0.25);
+            margin-bottom: 14px;
+        }
+        .promo-container {
+            background: #08121e;
+            border: 2px dashed #14a0ff;
+            border-radius: 12px;
+            padding: 16px;
+            margin: 16px 0;
+        }
+        .promo-label { font-size: 11px; text-transform: uppercase; color: #8fa6c2; letter-spacing: 1px; margin-bottom: 6px; }
+        .code-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+        .code-text {
+            font-size: 26px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #ffffff;
+            background: #102238;
+            padding: 8px 14px;
+            border-radius: 8px;
+            flex: 1;
+        }
+        .copy-btn {
+            background: #14a0ff;
+            color: #ffffff;
+            border: none;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .copy-btn:active { background: #0c7ac7; }
+        #copyMsg { color: #70c100; font-size: 12px; font-weight: 700; margin-top: 8px; min-height: 16px; }
+        .steps {
+            text-align: left;
+            background: #0b1726;
+            border-radius: 10px;
+            padding: 14px;
+            margin: 16px 0;
+            font-size: 13px;
+            color: #d1deed;
+        }
+        .step-item { display: flex; align-items: center; margin-bottom: 8px; }
+        .step-item:last-child { margin-bottom: 0; }
+        .step-num {
+            background: #14a0ff;
+            color: #fff;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+        .cta-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(180deg, #7ed600 0%, #5da100 100%);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 17px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            box-shadow: 0 6px 20px rgba(112, 193, 0, 0.45);
+            margin-top: 10px;
+        }
+        .payments {
+            margin-top: 16px;
+            padding-top: 12px;
+            border-top: 1px solid #1e3a5f;
+            font-size: 11px;
+            color: #8fa6c2;
+        }
+        .pay-badges { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+        .pay-tag { background: #162b45; padding: 3px 8px; border-radius: 4px; color: #cbd5e1; font-weight: 600; }
+        .footer { font-size: 10px; color: #64748b; margin-top: 14px; line-height: 1.4; }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <span class="badge" id="badge">OFFRE VIP ACTIVE</span>
-    <h1 id="title">BONUS DE BIENVENUE 1XBET</h1>
-    <div class="bonus" id="bonusText">Jusqu'à 130 000 XAF (ou 200$) OFFERTS !</div>
-    <p class="subtext" id="subtitle">Dépôts et retraits rapides (Mobile Money, Cartes, Portefeuilles électroniques)</p>
-
-    <div class="promo-box">
-        <span class="code" id="promoCode">GTE69</span>
-        <button class="copy-btn" id="copyBtn" onclick="copierCode()">📋 COPIER LE CODE</button>
-        <p id="msg" style="color: #70c100; font-size: 13px; font-weight: bold; margin: 8px 0 0 0;"></p>
+<div class="card">
+    <div class="header">
+        <div class="brand">1X<span>BET</span></div>
+        <div class="verified" id="badge">✔ OFFRE VÉRIFIÉE</div>
     </div>
 
-    <div class="steps" id="steps">
-        1️⃣ Copie le code promo <strong>GTE69</strong><br>
-        2️⃣ Clique sur le bouton vert ci-dessous<br>
-        3️⃣ Colle le code lors de ton inscription pour activer le bonus
+    <div class="content">
+        <div class="timer-bar" id="timerBox">⏳ Offre valable encore <span id="countdown">09:59</span></div>
+        <h1 id="title">ACTIVE TON BONUS DE BIENVENUE</h1>
+        <div class="highlight" id="bonusText">200 % JUSQU'À 130 000 FCFA</div>
+
+        <div class="promo-container">
+            <div class="promo-label" id="codeLabel">TON CODE PROMO EXCLUSIF</div>
+            <div class="code-row">
+                <div class="code-text" id="promoCode">GTE69</div>
+                <button class="copy-btn" id="copyBtn" onclick="copierCode()">COPIER</button>
+            </div>
+            <div id="copyMsg"></div>
+        </div>
+
+        <div class="steps" id="steps">
+            <div class="step-item"><span class="step-num">1</span><span>Copie le code promo <strong>GTE69</strong> ci-dessus</span></div>
+            <div class="step-item"><span class="step-num">2</span><span>Clique sur le bouton vert pour ouvrir l'inscription</span></div>
+            <div class="step-item"><span class="step-num">3</span><span>Colle le code dans la case « Code promo »</span></div>
+        </div>
+
+        <a href="https://reffpa.com/L?tag=d_6027940m_2896c_&site=6027940&ad=2896" id="ctaBtn" class="cta-btn">OBTENIR MON BONUS ➔</a>
+
+        <div class="payments">
+            <span id="payTitle">Dépôts et retraits instantanés :</span>
+            <div class="pay-badges">
+                <span class="pay-tag">MTN MoMo</span>
+                <span class="pay-tag">Orange Money</span>
+                <span class="pay-tag">Wave</span>
+                <span class="pay-tag">EVC Plus</span>
+                <span class="pay-tag">Visa / Mastercard</span>
+            </div>
+        </div>
+
+        <div class="footer" id="warning">18+ | Les jeux d'argent comportent des risques. Jouez de manière responsable.</div>
     </div>
-
-    <a href="https://reffpa.com/L?" id="ctaBtn" class="cta-btn">S'INSCRIRE MAINTENANT ➔</a>
-
-    <div class="warning" id="warning">18+ | Les jeux d'argent comportent des risques. Jouez de manière responsable.</div>
 </div>
 
 <script>
-// Détection automatique de la langue du navigateur (Français vs Anglais pour Égypte, Somalie, Bangladesh)
-var userLang = navigator.language || navigator.userLanguage;
-if (!userLang.toLowerCase().startsWith('fr')) {
-    document.getElementById('badge').innerText = "VIP WELCOME OFFER";
-    document.getElementById('title').innerText = "1XBET EXCLUSIVE BONUS";
-    document.getElementById('bonusText').innerText = "Up to 200% First Deposit Bonus!";
-    document.getElementById('subtitle').innerText = "Fast deposits & withdrawals (Mobile Money, Cards, E-wallets)";
-    document.getElementById('copyBtn').innerText = "📋 COPY PROMO CODE";
-    document.getElementById('steps').innerHTML = "1️⃣ Copy promo code <strong>GTE69</strong><br>2️⃣ Tap the green button below<br>3️⃣ Paste the code during registration to claim your bonus";
-    document.getElementById('ctaBtn').innerText = "REGISTER & CLAIM BONUS ➔";
+var isFr = (navigator.language || navigator.userLanguage).toLowerCase().startsWith('fr');
+if (!isFr) {
+    document.getElementById('badge').innerText = "✔ VERIFIED OFFER";
+    document.getElementById('timerBox').innerHTML = '⏳ Offer expires in <span id="countdown">09:59</span>';
+    document.getElementById('title').innerText = "ACTIVATE YOUR WELCOME BONUS";
+    document.getElementById('bonusText').innerText = "200% FIRST DEPOSIT BONUS";
+    document.getElementById('codeLabel').innerText = "YOUR EXCLUSIVE PROMO CODE";
+    document.getElementById('copyBtn').innerText = "COPY";
+    document.getElementById('steps').innerHTML =
+        '<div class="step-item"><span class="step-num">1</span><span>Copy promo code <strong>GTE69</strong> above</span></div>' +
+        '<div class="step-item"><span class="step-num">2</span><span>Tap the green button to open registration</span></div>' +
+        '<div class="step-item"><span class="step-num">3</span><span>Paste the code in the "Promo code" field</span></div>';
+    document.getElementById('ctaBtn').innerText = "CLAIM MY BONUS NOW ➔";
+    document.getElementById('payTitle').innerText = "Instant deposits & withdrawals:";
     document.getElementById('warning').innerText = "18+ | Gambling involves risk. Please play responsibly.";
 }
 
@@ -71,9 +222,17 @@ function copierCode() {
         document.execCommand("copy");
         document.body.removeChild(temp);
     }
-    var isFr = (navigator.language || navigator.userLanguage).toLowerCase().startsWith('fr');
-    document.getElementById("msg").innerText = isFr ? "✅ Code copié ! Clique sur le bouton vert." : "✅ Code copied! Tap the green button below.";
+    document.getElementById("copyMsg").innerText = isFr ? "✅ Code GTE69 copié ! Cliquez sur le bouton vert." : "✅ Code GTE69 copied! Tap the green button.";
 }
+
+var time = 599;
+setInterval(function() {
+    if (time <= 0) return;
+    time--;
+    var m = Math.floor(time / 60);
+    var s = time % 60;
+    document.getElementById("countdown").innerText = (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+}, 1000);
 </script>
 
 </body>
